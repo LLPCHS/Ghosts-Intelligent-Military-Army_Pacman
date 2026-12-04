@@ -1,0 +1,1137 @@
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000143E9C68D90>          Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000143EA173010>          Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000143E91FFD90>          Date: 2026-01-04 Time: 08:09
+INFO: Pacman died! Score: 330          Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:09
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:09
+INFO: Total Games Played: 3051         Date: 2026-01-04 Time: 08:09
+INFO: Average Score: 78.7         Date: 2026-01-04 Time: 08:09
+INFO: Win Rate: 72/3051 (2.36%)         Date: 2026-01-04 Time: 08:09
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:09
+INFO: Latest Score: 330.0         Date: 2026-01-04 Time: 08:09
+INFO: ==========================================         Date: 2026-01-04 Time: 08:09
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 08:10
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x0000015DC763C150>          Date: 2026-01-04 Time: 08:10
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:10
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 08:10
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000015DC83636D0>          Date: 2026-01-04 Time: 08:10
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000015DC83B9990>          Date: 2026-01-04 Time: 08:10
+INFO: Pacman died! Score: 1040          Date: 2026-01-04 Time: 08:10
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:10
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:10
+INFO: Total Games Played: 3052         Date: 2026-01-04 Time: 08:10
+INFO: Average Score: 79.0         Date: 2026-01-04 Time: 08:10
+INFO: Win Rate: 72/3052 (2.36%)         Date: 2026-01-04 Time: 08:10
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:10
+INFO: Latest Score: 1040.0         Date: 2026-01-04 Time: 08:10
+INFO: ==========================================         Date: 2026-01-04 Time: 08:10
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 08:22
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000001F589ABFB50>          Date: 2026-01-04 Time: 08:22
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:22
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 08:22
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001F5BE88D850>          Date: 2026-01-04 Time: 08:22
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001F5BE943D90>          Date: 2026-01-04 Time: 08:22
+INFO: Pacman died! Score: 600          Date: 2026-01-04 Time: 08:23
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-01-04 Time: 08:23
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:23
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:23
+INFO: Total Games Played: 3053         Date: 2026-01-04 Time: 08:23
+INFO: Average Score: 79.2         Date: 2026-01-04 Time: 08:23
+INFO: Win Rate: 72/3053 (2.36%)         Date: 2026-01-04 Time: 08:23
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:23
+INFO: Latest Score: 600.0         Date: 2026-01-04 Time: 08:23
+INFO: ==========================================         Date: 2026-01-04 Time: 08:23
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%......%G  G%......%
+%.%%...%%  %%...%%.%
+%.%o.%........%.o%.%
+%.%%.%.%%%%%%.%.%%.%
+%........P.........%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 08:27
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000001B66E43FB50>          Date: 2026-01-04 Time: 08:27
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:27
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 08:27
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001B62325A050>          Date: 2026-01-04 Time: 08:27
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001B622E79610>          Date: 2026-01-04 Time: 08:27
+INFO: Pacman died! Score: -140          Date: 2026-01-04 Time: 08:28
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:28
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:28
+INFO: Total Games Played: 3054         Date: 2026-01-04 Time: 08:28
+INFO: Average Score: 79.1         Date: 2026-01-04 Time: 08:28
+INFO: Win Rate: 72/3054 (2.36%)         Date: 2026-01-04 Time: 08:28
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:28
+INFO: Latest Score: -140.0         Date: 2026-01-04 Time: 08:28
+INFO: ==========================================         Date: 2026-01-04 Time: 08:28
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 08:30
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000001D0C69CFB50>          Date: 2026-01-04 Time: 08:30
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:30
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 08:30
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001D0FB76ADD0>          Date: 2026-01-04 Time: 08:30
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001D0FB8355D0>          Date: 2026-01-04 Time: 08:30
+INFO: Pacman died! Score: -330          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:31
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:31
+INFO: Total Games Played: 3055         Date: 2026-01-04 Time: 08:31
+INFO: Average Score: 79.0         Date: 2026-01-04 Time: 08:31
+INFO: Win Rate: 72/3055 (2.36%)         Date: 2026-01-04 Time: 08:31
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:31
+INFO: Latest Score: -330.0         Date: 2026-01-04 Time: 08:31
+INFO: ==========================================         Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 10 , 10          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000002002F135050>          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Starting game 1/10         Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002002F0FFC10>          Date: 2026-01-04 Time: 08:31
+INFO: Pacman died! Score: -150          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Starting game 2/10         Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002002F137610>          Date: 2026-01-04 Time: 08:31
+INFO: Pacman died! Score: -340          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Starting game 3/10         Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000020030B24450>          Date: 2026-01-04 Time: 08:31
+INFO: Pacman died! Score: -330          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Starting game 4/10         Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002002F205650>          Date: 2026-01-04 Time: 08:31
+INFO: Pacman died! Score: 400          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Starting game 5/10         Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:31
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002002EF85590>          Date: 2026-01-04 Time: 08:31
+INFO: Pacman died! Score: 60          Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Starting game 6/10         Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000020030C0CD10>          Date: 2026-01-04 Time: 08:32
+INFO: Pacman died! Score: 840          Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Starting game 7/10         Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002002FE14D90>          Date: 2026-01-04 Time: 08:32
+INFO: Pacman died! Score: 320          Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Starting game 8/10         Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:32
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000200382372D0>          Date: 2026-01-04 Time: 08:32
+INFO: Pacman died! Score: 150          Date: 2026-01-04 Time: 08:33
+DEBUG: DEBUG: Starting game 9/10         Date: 2026-01-04 Time: 08:33
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:33
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000020038570E90>          Date: 2026-01-04 Time: 08:33
+INFO: Pacman died! Score: 820          Date: 2026-01-04 Time: 08:34
+DEBUG: DEBUG: Starting game 10/10         Date: 2026-01-04 Time: 08:34
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002002F0FB7D0>          Date: 2026-01-04 Time: 08:34
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002003862A210>          Date: 2026-01-04 Time: 08:34
+INFO: Pacman died! Score: 1020          Date: 2026-01-04 Time: 08:35
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:35
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:35
+INFO: Total Games Played: 3065         Date: 2026-01-04 Time: 08:35
+INFO: Average Score: 79.6         Date: 2026-01-04 Time: 08:35
+INFO: Win Rate: 72/3065 (2.35%)         Date: 2026-01-04 Time: 08:35
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:35
+INFO: Latest Score: 1020.0         Date: 2026-01-04 Time: 08:35
+INFO: ==========================================         Date: 2026-01-04 Time: 08:35
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 08:52
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000001A186528AD0>          Date: 2026-01-04 Time: 08:52
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:52
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 08:52
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001A1875A8BD0>          Date: 2026-01-04 Time: 08:52
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001A187653890>          Date: 2026-01-04 Time: 08:52
+INFO: Pacman died! Score: 460          Date: 2026-01-04 Time: 08:53
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-01-04 Time: 08:53
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:53
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:53
+INFO: Total Games Played: 3066         Date: 2026-01-04 Time: 08:53
+INFO: Average Score: 79.7         Date: 2026-01-04 Time: 08:53
+INFO: Win Rate: 72/3066 (2.35%)         Date: 2026-01-04 Time: 08:53
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:53
+INFO: Latest Score: 460.0         Date: 2026-01-04 Time: 08:53
+INFO: ==========================================         Date: 2026-01-04 Time: 08:53
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 08:56
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000002417DA1C110>          Date: 2026-01-04 Time: 08:56
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 08:56
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 08:56
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000002417E7636D0>          Date: 2026-01-04 Time: 08:56
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002417E798A10>          Date: 2026-01-04 Time: 08:56
+INFO: Pacman died! Score: 70          Date: 2026-01-04 Time: 08:56
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 08:56
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 08:56
+INFO: Total Games Played: 3067         Date: 2026-01-04 Time: 08:56
+INFO: Average Score: 79.7         Date: 2026-01-04 Time: 08:56
+INFO: Win Rate: 72/3067 (2.35%)         Date: 2026-01-04 Time: 08:56
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 08:56
+INFO: Latest Score: 70.0         Date: 2026-01-04 Time: 08:56
+INFO: ==========================================         Date: 2026-01-04 Time: 08:56
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 50 , 50          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x0000021AF0FBC110>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Starting game 1/50         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF0FCA890>          Date: 2026-01-04 Time: 17:53
+INFO: Pacman died! Score: -300          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Starting game 2/50         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF10AADD0>          Date: 2026-01-04 Time: 17:53
+INFO: Pacman died! Score: 60          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Starting game 3/50         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AEE756F90>          Date: 2026-01-04 Time: 17:53
+INFO: Pacman died! Score: -220          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Starting game 4/50         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF8970350>          Date: 2026-01-04 Time: 17:53
+INFO: Pacman died! Score: -300          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Starting game 5/50         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF8A80350>          Date: 2026-01-04 Time: 17:53
+INFO: Pacman died! Score: -370          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Starting game 6/50         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF8AC5A90>          Date: 2026-01-04 Time: 17:53
+INFO: Pacman died! Score: 50          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Starting game 7/50         Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF11A6650>          Date: 2026-01-04 Time: 17:53
+INFO: Pacman died! Score: 710          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 8/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF8E2A150>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 210          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 9/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF91E2150>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -290          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 10/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF8EF1950>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 460          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 11/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF953AE90>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -330          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 12/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF9B67FD0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 13/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF9BA11D0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -30          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 14/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF9D8F590>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 90          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 15/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021ABC220E90>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 16/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF9FF4410>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -60          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 17/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF11BC050>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 18/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AF9D8F610>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 140          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 19/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA1570D0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 20/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA559C10>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 21/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA56B4D0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -170          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 22/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA68EC50>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -100          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 23/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA56B410>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -270          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 24/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA826850>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -80          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 25/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA6ED2D0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 26/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA922710>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 240          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 27/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA922E90>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 720          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 28/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFA5BD790>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman emerges victorious! Score: 1670         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 29/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFB36DF10>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 30/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFAC46650>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 210          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 31/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFB378E90>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -380          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 32/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFB536450>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 80          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 33/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFB36E390>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 180          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 34/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFB7B6F90>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -200          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 35/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFB6F2E10>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman emerges victorious! Score: 1670         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 36/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFBC57190>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -230          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 37/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFBCCF0D0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 220          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 38/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFBCCCFD0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 650          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 39/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC20B3D0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 60          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 40/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC321BD0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -330          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 41/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC36B710>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 42/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC383A50>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -370          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 43/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC3B2810>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 120          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 44/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC35AD90>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 580          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 45/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC81A150>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 60          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 46/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFC35AED0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 47/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFCB98BD0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 48/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFCBC9E50>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 10          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 49/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFCC93890>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 20          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Starting game 50/50         Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x0000021AF0FCB610>          Date: 2026-01-04 Time: 17:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021AFCE2A3D0>          Date: 2026-01-04 Time: 17:54
+INFO: Pacman died! Score: 320          Date: 2026-01-04 Time: 17:55
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 17:55
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 17:55
+INFO: Total Games Played: 3117         Date: 2026-01-04 Time: 17:55
+INFO: Average Score: 78.6         Date: 2026-01-04 Time: 17:55
+INFO: Win Rate: 74/3117 (2.37%)         Date: 2026-01-04 Time: 17:55
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 17:55
+INFO: Latest Score: 320.0         Date: 2026-01-04 Time: 17:55
+INFO: ==========================================         Date: 2026-01-04 Time: 17:55
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 10 , 10          Date: 2026-01-04 Time: 17:55
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000193D2265050>          Date: 2026-01-04 Time: 17:55
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 17:55
+DEBUG: DEBUG: Starting game 1/10         Date: 2026-01-04 Time: 17:55
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:55
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193D2338890>          Date: 2026-01-04 Time: 17:55
+INFO: Pacman died! Score: 460          Date: 2026-01-04 Time: 17:56
+DEBUG: DEBUG: Starting game 2/10         Date: 2026-01-04 Time: 17:56
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:56
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193D233B310>          Date: 2026-01-04 Time: 17:56
+INFO: Pacman died! Score: 240          Date: 2026-01-04 Time: 17:57
+DEBUG: DEBUG: Starting game 3/10         Date: 2026-01-04 Time: 17:57
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:57
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193DB8EF110>          Date: 2026-01-04 Time: 17:57
+INFO: Pacman emerges victorious! Score: 1670         Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Starting game 4/10         Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193D2D69950>          Date: 2026-01-04 Time: 17:58
+INFO: Pacman died! Score: -140          Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Starting game 5/10         Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193D2E01C90>          Date: 2026-01-04 Time: 17:58
+INFO: Pacman died! Score: 620          Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Starting game 6/10         Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:58
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193DBBC7390>          Date: 2026-01-04 Time: 17:58
+INFO: Pacman died! Score: 50          Date: 2026-01-04 Time: 17:59
+DEBUG: DEBUG: Starting game 7/10         Date: 2026-01-04 Time: 17:59
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:59
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193DBD07E50>          Date: 2026-01-04 Time: 17:59
+INFO: Pacman died! Score: -160          Date: 2026-01-04 Time: 17:59
+DEBUG: DEBUG: Starting game 8/10         Date: 2026-01-04 Time: 17:59
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 17:59
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193DBE7D250>          Date: 2026-01-04 Time: 17:59
+INFO: Pacman died! Score: 460          Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Starting game 9/10         Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193DC3765D0>          Date: 2026-01-04 Time: 18:00
+INFO: Pacman died! Score: -320          Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Starting game 10/10         Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000193D2266E50>          Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000193DC1BADD0>          Date: 2026-01-04 Time: 18:00
+INFO: Pacman died! Score: -350          Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 18:00
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 18:00
+INFO: Total Games Played: 3127         Date: 2026-01-04 Time: 18:00
+INFO: Average Score: 79.1         Date: 2026-01-04 Time: 18:00
+INFO: Win Rate: 75/3127 (2.40%)         Date: 2026-01-04 Time: 18:00
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 18:00
+INFO: Latest Score: -350.0         Date: 2026-01-04 Time: 18:00
+INFO: ==========================================         Date: 2026-01-04 Time: 18:00
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 20 , 20          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000001E649EC9AD0>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 1/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E64AA79B50>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman emerges victorious! Score: 1470         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 2/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E64AC60C90>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 580          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 3/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E6524ABF90>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -330          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 4/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E652B3E8D0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -120          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 5/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E652D34BD0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -330          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 6/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E65294E7D0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 320          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 7/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E65307CBD0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 770          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 8/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E653376FD0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 160          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 9/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E6538DC7D0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 60          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 10/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E653D39F90>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -70          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 11/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E653DB1450>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 390          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 12/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E653E9BD50>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 350          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 13/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E654348D90>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 14/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E65408F8D0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 15/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E65436AFD0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 16/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E654392D90>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 17/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E6543CBDD0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: -230          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 18/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E64AA79290>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 970          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 19/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E6545FE5D0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 280          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Starting game 20/20         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x000001E64AA7A710>          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E654BB2CD0>          Date: 2026-01-04 Time: 18:01
+INFO: Pacman died! Score: 620          Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 18:01
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 18:01
+INFO: Total Games Played: 3147         Date: 2026-01-04 Time: 18:01
+INFO: Average Score: 79.7         Date: 2026-01-04 Time: 18:01
+INFO: Win Rate: 76/3147 (2.41%)         Date: 2026-01-04 Time: 18:01
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 18:01
+INFO: Latest Score: 620.0         Date: 2026-01-04 Time: 18:01
+INFO: ==========================================         Date: 2026-01-04 Time: 18:01
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 30 , 30          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000211CDEC9AD0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 1/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211CEDB9750>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 120          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 2/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D666F110>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -400          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 3/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211CED82C10>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 850          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 4/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D6B3EF90>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 290          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 5/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D6F4EF90>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 540          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 6/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D66C9210>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 460          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 7/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D77365D0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 380          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 8/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D7B4BF50>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 40          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 9/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D7C8B9D0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -260          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 10/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D813E6D0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 230          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 11/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D80FF0D0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 590          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 12/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D86E28D0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -340          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 13/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D8663FD0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman emerges victorious! Score: 2070         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 14/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D8DD5D10>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 550          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 15/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D86F5790>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 540          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 16/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D96B1D50>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -280          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 17/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D972F5D0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 18/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D9740C10>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -420          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 19/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D9762890>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -240          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 20/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D97E8810>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 540          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 21/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D9109E50>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 980          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 22/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D8A5C790>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 340          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 23/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211D742C0D0>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -390          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 24/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211DA18CB50>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 340          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 25/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211DA2F4490>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 60          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 26/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211DA3EA810>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 500          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 27/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211DA18F790>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 240          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 28/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211DA8BAF50>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 0          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 29/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211DA9A2D90>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: -330          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Starting game 30/30         Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Using graphics display: <textDisplay.NullGraphics object at 0x00000211CEDBA7D0>          Date: 2026-01-04 Time: 18:02
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000211DAA41250>          Date: 2026-01-04 Time: 18:02
+INFO: Pacman died! Score: 250          Date: 2026-01-04 Time: 18:03
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 18:03
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 18:03
+INFO: Total Games Played: 3177         Date: 2026-01-04 Time: 18:03
+INFO: Average Score: 81.1         Date: 2026-01-04 Time: 18:03
+INFO: Win Rate: 77/3177 (2.42%)         Date: 2026-01-04 Time: 18:03
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 18:03
+INFO: Latest Score: 250.0         Date: 2026-01-04 Time: 18:03
+INFO: ==========================================         Date: 2026-01-04 Time: 18:03
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 5 , 5          Date: 2026-01-04 Time: 18:03
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000001A51553C150>          Date: 2026-01-04 Time: 18:03
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 18:03
+DEBUG: DEBUG: Starting game 1/5         Date: 2026-01-04 Time: 18:03
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001A516263790>          Date: 2026-01-04 Time: 18:03
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001A516368650>          Date: 2026-01-04 Time: 18:03
+INFO: Pacman died! Score: 750          Date: 2026-01-04 Time: 18:04
+DEBUG: DEBUG: Starting game 2/5         Date: 2026-01-04 Time: 18:04
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001A516263790>          Date: 2026-01-04 Time: 18:04
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001A516292010>          Date: 2026-01-04 Time: 18:04
+INFO: Pacman died! Score: 400          Date: 2026-01-04 Time: 18:05
+DEBUG: DEBUG: Starting game 3/5         Date: 2026-01-04 Time: 18:05
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001A516263790>          Date: 2026-01-04 Time: 18:05
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001A517D27110>          Date: 2026-01-04 Time: 18:05
+INFO: Pacman died! Score: 360          Date: 2026-01-04 Time: 18:06
+DEBUG: DEBUG: Starting game 4/5         Date: 2026-01-04 Time: 18:06
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001A516263790>          Date: 2026-01-04 Time: 18:06
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001A516AFCD90>          Date: 2026-01-04 Time: 18:06
+INFO: Pacman died! Score: -310          Date: 2026-01-04 Time: 18:06
+DEBUG: DEBUG: Starting game 5/5         Date: 2026-01-04 Time: 18:06
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001A516263790>          Date: 2026-01-04 Time: 18:06
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001A51F833C90>          Date: 2026-01-04 Time: 18:06
+INFO: Pacman died! Score: 370          Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 18:07
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 18:07
+INFO: Total Games Played: 3182         Date: 2026-01-04 Time: 18:07
+INFO: Average Score: 81.5         Date: 2026-01-04 Time: 18:07
+INFO: Win Rate: 77/3182 (2.42%)         Date: 2026-01-04 Time: 18:07
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 18:07
+INFO: Latest Score: 370.0         Date: 2026-01-04 Time: 18:07
+INFO: ==========================================         Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x0000023FA69D4110>          Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x0000023FA69DAE90>          Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000023FA6AA4F90>          Date: 2026-01-04 Time: 18:07
+INFO: Pacman died! Score: 270          Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 18:07
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 18:07
+INFO: Total Games Played: 3183         Date: 2026-01-04 Time: 18:07
+INFO: Average Score: 81.5         Date: 2026-01-04 Time: 18:07
+INFO: Win Rate: 77/3183 (2.42%)         Date: 2026-01-04 Time: 18:07
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 18:07
+INFO: Latest Score: 270.0         Date: 2026-01-04 Time: 18:07
+INFO: ==========================================         Date: 2026-01-04 Time: 18:07
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000192E9ECFB50>          Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001929EC43790>          Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001929ED283D0>          Date: 2026-01-04 Time: 18:08
+INFO: Pacman emerges victorious! Score: 1470         Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-01-04 Time: 18:08
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-01-04 Time: 18:08
+INFO: Total Games Played: 3184         Date: 2026-01-04 Time: 18:08
+INFO: Average Score: 81.9         Date: 2026-01-04 Time: 18:08
+INFO: Win Rate: 78/3184 (2.45%)         Date: 2026-01-04 Time: 18:08
+INFO: Best Score: 2270.0         Date: 2026-01-04 Time: 18:08
+INFO: Latest Score: 1470.0         Date: 2026-01-04 Time: 18:08
+INFO: ==========================================         Date: 2026-01-04 Time: 18:08
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000181BBC6A650>          Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000181BBC67110>          Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000181BBD22910>          Date: 2026-12-03 Time: 15:53
+INFO: Pacman died! Score: 600          Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 15:53
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 15:53
+INFO: Total Games Played: 3185         Date: 2026-12-03 Time: 15:53
+INFO: Average Score: 82.1         Date: 2026-12-03 Time: 15:53
+INFO: Win Rate: 78/3185 (2.45%)         Date: 2026-12-03 Time: 15:53
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 15:53
+INFO: Latest Score: 600.0         Date: 2026-12-03 Time: 15:53
+INFO: ==========================================         Date: 2026-12-03 Time: 15:53
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000002A45022E9D0>          Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000002A45062D8D0>          Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000002A4506CBCD0>          Date: 2026-12-03 Time: 15:54
+INFO: Pacman emerges victorious! Score: 1670         Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 15:54
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 15:54
+INFO: Total Games Played: 3186         Date: 2026-12-03 Time: 15:54
+INFO: Average Score: 82.6         Date: 2026-12-03 Time: 15:54
+INFO: Win Rate: 79/3186 (2.48%)         Date: 2026-12-03 Time: 15:54
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 15:54
+INFO: Latest Score: 1670.0         Date: 2026-12-03 Time: 15:54
+INFO: ==========================================         Date: 2026-12-03 Time: 15:54
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000168E4937210>          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000168E59AD650>          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000168E5A53950>          Date: 2026-12-03 Time: 15:56
+INFO: Pacman died! Score: -200          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 15:56
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 15:56
+INFO: Total Games Played: 3187         Date: 2026-12-03 Time: 15:56
+INFO: Average Score: 82.5         Date: 2026-12-03 Time: 15:56
+INFO: Win Rate: 79/3187 (2.48%)         Date: 2026-12-03 Time: 15:56
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 15:56
+INFO: Latest Score: -200.0         Date: 2026-12-03 Time: 15:56
+INFO: ==========================================         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x0000020C93DD9F90>          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x0000020C942B0BD0>          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000020C94372910>          Date: 2026-12-03 Time: 15:56
+INFO: Pacman died! Score: -410          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 15:56
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 15:56
+INFO: Total Games Played: 3188         Date: 2026-12-03 Time: 15:56
+INFO: Average Score: 82.4         Date: 2026-12-03 Time: 15:56
+INFO: Win Rate: 79/3188 (2.48%)         Date: 2026-12-03 Time: 15:56
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 15:56
+INFO: Latest Score: -410.0         Date: 2026-12-03 Time: 15:56
+INFO: ==========================================         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x0000021F091D7B50>          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x0000021F091D5490>          Date: 2026-12-03 Time: 15:56
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000021F092A3050>          Date: 2026-12-03 Time: 15:56
+INFO: Pacman emerges victorious! Score: 1870         Date: 2026-12-03 Time: 15:57
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 15:57
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 15:57
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 15:57
+INFO: Total Games Played: 3189         Date: 2026-12-03 Time: 15:57
+INFO: Average Score: 82.9         Date: 2026-12-03 Time: 15:57
+INFO: Win Rate: 80/3189 (2.51%)         Date: 2026-12-03 Time: 15:57
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 15:57
+INFO: Latest Score: 1870.0         Date: 2026-12-03 Time: 15:57
+INFO: ==========================================         Date: 2026-12-03 Time: 15:57
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000218E64C7210>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000218E756D6D0>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000218E76139D0>          Date: 2026-12-03 Time: 16:11
+INFO: Pacman died! Score: -380          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 16:11
+INFO: Total Games Played: 3190         Date: 2026-12-03 Time: 16:11
+INFO: Average Score: 82.8         Date: 2026-12-03 Time: 16:11
+INFO: Win Rate: 80/3190 (2.51%)         Date: 2026-12-03 Time: 16:11
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 16:11
+INFO: Latest Score: -380.0         Date: 2026-12-03 Time: 16:11
+INFO: ==========================================         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x0000017433AD8E90>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x0000017433FA6DD0>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000017434066450>          Date: 2026-12-03 Time: 16:11
+INFO: Pacman died! Score: -460          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 16:11
+INFO: Total Games Played: 3191         Date: 2026-12-03 Time: 16:11
+INFO: Average Score: 82.6         Date: 2026-12-03 Time: 16:11
+INFO: Win Rate: 80/3191 (2.51%)         Date: 2026-12-03 Time: 16:11
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 16:11
+INFO: Latest Score: -460.0         Date: 2026-12-03 Time: 16:11
+INFO: ==========================================         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x00000260C5ADD550>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x00000260C6B967D0>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Game object created: <game.Game object at 0x00000260C6C56050>          Date: 2026-12-03 Time: 16:11
+INFO: Pacman died! Score: 210          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 16:11
+INFO: Total Games Played: 3192         Date: 2026-12-03 Time: 16:11
+INFO: Average Score: 82.7         Date: 2026-12-03 Time: 16:11
+INFO: Win Rate: 80/3192 (2.51%)         Date: 2026-12-03 Time: 16:11
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 16:11
+INFO: Latest Score: 210.0         Date: 2026-12-03 Time: 16:11
+INFO: ==========================================         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x0000029520DF5210>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x0000029520D9CD50>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Game object created: <game.Game object at 0x0000029520E3BC10>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Entering runGames with layout: %%%%%%%%%%%%%%%%%%%%
+%o...%........%....%
+%.%%.%.%%%%%%.%.%%.%
+%.%..............%.%
+%.%.%%.%%  %%.%%.%.%
+%......%G  G%......%
+%.%.%%.%%%%%%.%%.%.%
+%.%..............%.%
+%.%%.%.%%%%%%.%.%%.%
+%....%...P....%...o%
+%%%%%%%%%%%%%%%%%%%% , 1 , 1          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Rules created: <__main__.ClassicGameRules object at 0x000001E8B19A8E90>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Loaded previous game stats from all_game_stats.pkl         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Starting game 1/1         Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Using graphics display: <graphicsDisplay.PacmanGraphics object at 0x000001E8B1E76DD0>          Date: 2026-12-03 Time: 16:11
+DEBUG: DEBUG: Game object created: <game.Game object at 0x000001E8B1F36450>          Date: 2026-12-03 Time: 16:11
+INFO: Pacman died! Score: -500          Date: 2026-12-03 Time: 16:12
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 16:12
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 16:12
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 16:12
+INFO: Total Games Played: 3193         Date: 2026-12-03 Time: 16:12
+INFO: Average Score: 82.5         Date: 2026-12-03 Time: 16:12
+INFO: Win Rate: 80/3193 (2.51%)         Date: 2026-12-03 Time: 16:12
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 16:12
+INFO: Latest Score: -500.0         Date: 2026-12-03 Time: 16:12
+INFO: ==========================================         Date: 2026-12-03 Time: 16:12
+INFO: Pacman died! Score: 430          Date: 2026-12-03 Time: 16:12
+DEBUG: DEBUG: KeyboardAgent reset         Date: 2026-12-03 Time: 16:12
+DEBUG: DEBUG: Saved all game stats to all_game_stats.pkl         Date: 2026-12-03 Time: 16:12
+INFO: 
+=== FINAL STATS (ALL GAMES EVER PLAYED) ===         Date: 2026-12-03 Time: 16:12
+INFO: Total Games Played: 3193         Date: 2026-12-03 Time: 16:12
+INFO: Average Score: 82.8         Date: 2026-12-03 Time: 16:12
+INFO: Win Rate: 80/3193 (2.51%)         Date: 2026-12-03 Time: 16:12
+INFO: Best Score: 2270.0         Date: 2026-12-03 Time: 16:12
+INFO: Latest Score: 430.0         Date: 2026-12-03 Time: 16:12
+INFO: ==========================================         Date: 2026-12-03 Time: 16:12
